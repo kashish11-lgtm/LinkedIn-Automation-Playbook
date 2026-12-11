@@ -2,7 +2,7 @@
 
 **Profile automation with Claude:** a nine-step playbook, with prompts you can copy and paste, for taking a LinkedIn profile recruiters scroll past and turning it into one they shortlist. It takes about three hours.
 
-Open `index.html` in a browser to read the full playbook.
+**Read it live:** https://kashish11-lgtm.github.io/LinkedIn-Automation-Playbook/
 
 ## The nine steps
 
