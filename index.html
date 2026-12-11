@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LinkedIn Automation Playbook · Profile optimisation with Claude</title>
+<meta name="description" content="A replicable 9-step playbook with copy-paste prompts to optimise a LinkedIn profile with Claude.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0;background:#F6F5F1}
+a{color:#2F5BEA}a:hover{color:#1E3FB8}
+</style>
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0E1B2C; background: #F6F5F1; line-height: 1.55; font-size: 16px">
+
+<!-- HERO -->
+<header style="background: #0E1B2C; color: #F6F5F1; padding: 88px 24px 72px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #A9B8D9">A replicable playbook · 9 steps · copy-paste prompts</div>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(40px, 6vw, 72px); line-height: 1.02; letter-spacing: -0.02em; max-width: 900px">Optimise any LinkedIn profile with Claude</h1>
+<p style="margin: 0; font-size: 20px; color: #C9D3E6; max-width: 760px">Take a profile recruiters scroll past and turn it into one they shortlist, in about three hours.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 16px">
+<div style="border: 1px solid #2A3B55; border-radius: 14px; padding: 20px 22px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #FFFFFF">9</div>
+<div style="font-size: 14px; color: #A9B8D9">steps, run in order</div>
+</div>
+<div style="border: 1px solid #2A3B55; border-radius: 14px; padding: 20px 22px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #FFFFFF">~3 hrs</div>
+<div style="font-size: 14px; color: #A9B8D9">with Claude doing the heavy lifting</div>
+</div>
+</div>
+</div>
+</header>
+
+<main style="max-width: 1120px; margin: 0 auto; padding: 0 24px 96px; display: flex; flex-direction: column; gap: 88px">
+
+<!-- GROUND RULES -->
+<section style="display: flex; flex-direction: column; gap: 24px; margin-top: 72px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #2F5BEA">Before you start</div>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700; letter-spacing: -0.01em">Ground rules to give Claude every session</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<div style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px">Never invent numbers</div>
+<div style="color: #5B6472; font-size: 15px">If proof is missing, Claude asks one question first.</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px">Be a critical recruiter</div>
+<div style="color: #5B6472; font-size: 15px">Flag anything a hiring manager would challenge.</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px">One version of the truth</div>
+<div style="color: #5B6472; font-size: 15px">Profile, resume and outreach say the same thing.</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px">Sound like a person</div>
+<div style="color: #5B6472; font-size: 15px">No corporate filler and no "passionate about".</div>
+</div>
+</div>
+<div style="background: #E8EEFD; border-radius: 14px; padding: 18px 22px; font-size: 15px; color: #1C2B40"><strong>Optional:</strong> with Claude in Chrome connected, Claude can read the live profile and make the edits for you. Ask it to switch off "Notify network" before each save and to skip LinkedIn's "share this update" prompts. Every prompt here also works if you just paste in your profile text.</div>
+</section>
+
+<!-- ROADMAP -->
+<section style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #2F5BEA">The route</div>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700; letter-spacing: -0.01em">Nine steps, each feeding the next</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px">
+<a href="#step1" style="text-decoration: none; color: #0E1B2C; background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 12px; padding: 16px 18px; display: flex; gap: 12px; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; color: #2F5BEA; font-weight: 500">01</span><span style="font-weight: 600">Audit</span></a>
+<a href="#step2" style="text-decoration: none; color: #0E1B2C; background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 12px; padding: 16px 18px; display: flex; gap: 12px; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; color: #2F5BEA; font-weight: 500">02</span><span style="font-weight: 600">Positioning</span></a>
+<a href="#step3" style="text-decoration: none; color: #0E1B2C; background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 12px; padding: 16px 18px; display: flex; gap: 12px; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; color: #2F5BEA; font-weight: 500">03</span><span style="font-weight: 600">Headline</span></a>
+<a href="#step4" style="text-decoration: none; color: #0E1B2C; background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 12px; padding: 16px 18px; display: flex; gap: 12px; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; color: #2F5BEA; font-weight: 500">04</span><span style="font-weight: 600">About</span></a>
+<a href="#step5" style="text-decoration: none; color: #0E1B2C; background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 12px; padding: 16px 18px; display: flex; gap: 12px; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; color: #2F5BEA; font-weight: 500">05</span><span style="font-weight: 600">Experience</span></a>
+<a href="#step6" style="text-decoration: none; color: #0E1B2C; background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 12px; padding: 16px 18px; display: flex; gap: 12px; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; color: #2F5BEA; font-weight: 500">06</span><span style="font-weight: 600">Keywords &amp; skills</span></a>
+<a href="#step7" style="text-decoration: none; color: #0E1B2C; background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 12px; padding: 16px 18px; display: flex; gap: 12px; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; color: #2F5BEA; font-weight: 500">07</span><span style="font-weight: 600">Clean-up</span></a>
+<a href="#step8" style="text-decoration: none; color: #0E1B2C; background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 12px; padding: 16px 18px; display: flex; gap: 12px; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; color: #2F5BEA; font-weight: 500">08</span><span style="font-weight: 600">Search visibility</span></a>
+<a href="#step9" style="text-decoration: none; color: #0E1B2C; background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 12px; padding: 16px 18px; display: flex; gap: 12px; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; color: #2F5BEA; font-weight: 500">09</span><span style="font-weight: 600">Final review</span></a>
+</div>
+</section>
+
+<!-- INPUTS -->
+<section style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #2F5BEA">Inputs checklist</div>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700; letter-spacing: -0.01em">Gather these first. Ten minutes saves an hour.</h2>
+<p style="margin: 0; color: #5B6472; max-width: 720px">Claude can only be as specific as the material you give it. Missing proof is where generic profiles come from.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 16px; overflow: hidden">
+<div style="display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr); gap: 16px; padding: 14px 24px; background: #0E1B2C; color: #C9D3E6; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase"><span>What to gather</span><span>Why Claude needs it</span><span>Steps</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr); gap: 16px; padding: 16px 24px; border-top: 1px solid #EEEBE3; font-size: 15px"><span style="font-weight: 600">LinkedIn profile URL or full profile text</span><span style="color: #5B6472">To audit what recruiters actually see</span><span style="color: #2F5BEA; font-family: 'JetBrains Mono', monospace">1 · 9</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr); gap: 16px; padding: 16px 24px; border-top: 1px solid #EEEBE3; font-size: 15px"><span style="font-weight: 600">Latest resume</span><span style="color: #5B6472">The source of truth for titles, dates and numbers</span><span style="color: #2F5BEA; font-family: 'JetBrains Mono', monospace">5 · 9</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr); gap: 16px; padding: 16px 24px; border-top: 1px solid #EEEBE3; font-size: 15px"><span style="font-weight: 600">Analytics: views, search appearances, where you appeared</span><span style="color: #5B6472">Shows whether the problem is search or content</span><span style="color: #2F5BEA; font-family: 'JetBrains Mono', monospace">1 · 8</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr); gap: 16px; padding: 16px 24px; border-top: 1px solid #EEEBE3; font-size: 15px"><span style="font-weight: 600">Target roles, locations, industries</span><span style="color: #5B6472">Positioning and keywords</span><span style="color: #2F5BEA; font-family: 'JetBrains Mono', monospace">2 · 3 · 8</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr); gap: 16px; padding: 16px 24px; border-top: 1px solid #EEEBE3; font-size: 15px"><span style="font-weight: 600">4–6 real job descriptions</span><span style="color: #5B6472">Keyword gap analysis</span><span style="color: #2F5BEA; font-family: 'JetBrains Mono', monospace">6</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr); gap: 16px; padding: 16px 24px; border-top: 1px solid #EEEBE3; font-size: 15px"><span style="font-weight: 600">Proof numbers per role, with their time period</span><span style="color: #5B6472">Impact bullets. Claude must not invent these.</span><span style="color: #2F5BEA; font-family: 'JetBrains Mono', monospace">3 · 4 · 5</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr); gap: 16px; padding: 16px 24px; border-top: 1px solid #EEEBE3; font-size: 15px"><span style="font-weight: 600">Notice period, visa, employer-privacy needs</span><span style="color: #5B6472">Open to Work settings and discretion</span><span style="color: #2F5BEA; font-family: 'JetBrains Mono', monospace">8</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr); gap: 16px; padding: 16px 24px; border-top: 1px solid #EEEBE3; font-size: 15px"><span style="font-weight: 600">Current Open to Work settings</span><span style="color: #5B6472">Hidden fields that recruiters filter on</span><span style="color: #2F5BEA; font-family: 'JetBrains Mono', monospace">8</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr); gap: 16px; padding: 16px 24px; border-top: 1px solid #EEEBE3; font-size: 15px"><span style="font-weight: 600">Best-performing posts</span><span style="color: #5B6472">The Featured section</span><span style="color: #2F5BEA; font-family: 'JetBrains Mono', monospace">7</span></div>
+</div>
+</section>
+
+<!-- STEPS -->
+<section style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #2F5BEA">The steps</div>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700; letter-spacing: -0.01em">What to give Claude, and exactly what to ask</h2>
+</div>
+
+<!-- STEP 1 -->
+<article id="step1" style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 20px; padding: 36px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; gap: 20px; align-items: baseline; flex-wrap: wrap"><span style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #2F5BEA">STEP 01</span><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">Audit</h3></div>
+<p style="margin: 0; font-size: 17px; max-width: 820px">Find out why recruiters aren't reaching you. The answer is usually in the analytics: in our case, 89% of appearances came from posts and only 2.9% from search. That meant the fields recruiters search on were weak, not the content.</p>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; font-size: 14px"><span style="font-weight: 600">Inputs:</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">Profile URL or text</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">Analytics screenshot</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">Open to Work settings</span></div>
+<div style="background: #0E1B2C; border-radius: 14px; padding: 24px 26px; display: flex; flex-direction: column; gap: 12px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #7FA2FF">PROMPT</div><pre style="margin: 0; white-space: pre-wrap; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.65; color: #E6EBF5">Audit my LinkedIn profile and tell me exactly why recruiters aren't finding me.
+
+Profile: [paste profile text or URL]
+Analytics: [search appearances per week, % from search vs posts, recruiters who viewed]
+Open to Work: [job titles, locations, notice period, visibility]
+
+Check, in this order:
+1. The fields recruiter search weights most: headline, current job title, past titles, skills (and which are pinned as top skills), location, Open to Work titles
+2. The current role: is it described with results, or just one line?
+3. Dates and consistency: overlapping 'Present' roles, unexplained gaps, numbers that differ between sections
+4. Anything that dilutes positioning: services, clutter, junior entries, a public resume with contact details
+
+Rank the problems by damage, be specific, and quote the exact text that's wrong. Don't fix anything yet.</pre></div>
+</article>
+
+<!-- STEP 2 -->
+<article id="step2" style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 20px; padding: 36px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; gap: 20px; align-items: baseline; flex-wrap: wrap"><span style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #2F5BEA">STEP 02</span><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">Positioning</h3></div>
+<p style="margin: 0; font-size: 17px; max-width: 820px">Pick the 2–3 role types you're credible for now, and one sentence that runs through everything. Without it, the headline, About and outreach pull in different directions.</p>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; font-size: 14px"><span style="font-weight: 600">Inputs:</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">Target roles</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">Locations &amp; industries</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">Timeline &amp; notice period</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">Processes already in motion</span></div>
+<div style="background: #0E1B2C; border-radius: 14px; padding: 24px 26px; display: flex; flex-direction: column; gap: 12px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #7FA2FF">PROMPT</div><pre style="margin: 0; white-space: pre-wrap; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.65; color: #E6EBF5">Act as a career strategist. I want to move to a new role in [timeline] in [locations].
+Target roles: [titles]. Industries: [list]. Already in process: [companies and stage].
+Notice period: [X]. Resume: [attach].
+
+Give me:
+1. An honest view of whether the timeline is realistic, given hiring cycles and my notice period
+2. Three role tiers: bullseye (strongest fit), stretch (title step-up) and adjacent (a different function where I'm still competitive)
+3. A one-sentence positioning statement I can use everywhere
+4. What NOT to chase right now, and why
+Be critical. If I'm aiming too low or too high, say so.</pre></div>
+</article>
+
+<!-- STEP 3 -->
+<article id="step3" style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 20px; padding: 36px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; gap: 20px; align-items: baseline; flex-wrap: wrap"><span style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #2F5BEA">STEP 03</span><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">Headline</h3></div>
+<p style="margin: 0; font-size: 17px; max-width: 820px">Match what a recruiter types into search, then give them one number that makes them stop. Recruiters search for job titles, not adjectives, so "Category Manager" beats "Category Leader" when it comes to being found.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
+<div style="background: #F6F5F1; border-radius: 12px; padding: 16px 18px; font-size: 15px"><strong>Title first.</strong> The exact title recruiters search for, then the domain.</div>
+<div style="background: #F6F5F1; border-radius: 12px; padding: 16px 18px; font-size: 15px"><strong>Number early.</strong> The biggest number within the first 100 characters, where it still shows when search results cut the headline short.</div>
+<div style="background: #F6F5F1; border-radius: 12px; padding: 16px 18px; font-size: 15px"><strong>Present tense.</strong> "Managed" reads as if you've left.</div>
+<div style="background: #F6F5F1; border-radius: 12px; padding: 16px 18px; font-size: 15px"><strong>Defensible.</strong> Label projections ("annualised run-rate") and do the maths correctly.</div>
+</div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; font-size: 14px"><span style="font-weight: 600">Inputs:</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">Official title</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">Target keywords</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">1–2 proof numbers + period</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">Employers &amp; school</span></div>
+<div style="background: #0E1B2C; border-radius: 14px; padding: 24px 26px; display: flex; flex-direction: column; gap: 12px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #7FA2FF">PROMPT</div><pre style="margin: 0; white-space: pre-wrap; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.65; color: #E6EBF5">Write 3 LinkedIn headline variations for [target roles] in [location].
+Official current title: [title]. Proof numbers (with time period): [list].
+Former employers: [list]. School: [name].
+
+One should be keyword-first (built for search), one results-first (built to catch a recruiter's eye), and one for [adjacent role type].
+Under 220 characters each. Then tell me which one you'd pick as a recruiter and why.
+Flag any number that wouldn't hold up if a hiring manager checked it.</pre></div>
+</article>
+
+<!-- STEP 4 -->
+<article id="step4" style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 20px; padding: 36px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; gap: 20px; align-items: baseline; flex-wrap: wrap"><span style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #2F5BEA">STEP 04</span><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">About</h3></div>
+<p style="margin: 0; font-size: 17px; max-width: 820px">This is where a recruiter decides whether to keep reading. It should sound like a person, not a list of skills.</p>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; font-size: 14px"><span style="font-weight: 600">Inputs:</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">Your point of view</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">Current role &amp; scale</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">Problems you solve</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">3 achievements with proof</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">What you're open to</span></div>
+<div style="background: #0E1B2C; border-radius: 14px; padding: 24px 26px; display: flex; flex-direction: column; gap: 12px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #7FA2FF">PROMPT</div><pre style="margin: 0; white-space: pre-wrap; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.65; color: #E6EBF5">Rewrite my LinkedIn About section in a strong but natural tone. Structure:
+- An opening hook (a real point of view from my work, not a cliche)
+- My current professional identity and scale
+- The problems I solve, written as the hiring manager would describe the pain, each with a proof number where I have one
+- My strongest skills and tools
+- 2–3 achievements with proof
+- The opportunities or collaborations I'm open to
+
+Keep it human, specific and easy to scan. No corporate language. Plain text, ready to paste. Under 2,600 characters.
+Use only these facts: [paste facts]. Ask me before using any number I haven't given you.</pre></div>
+</article>
+
+<!-- STEP 5 -->
+<article id="step5" style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 20px; padding: 36px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; gap: 20px; align-items: baseline; flex-wrap: wrap"><span style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #2F5BEA">STEP 05</span><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">Experience</h3></div>
+<p style="margin: 0; font-size: 17px; max-width: 820px">After the headline, the current role gets the most views on a profile, so it needs the most detail. Rewrite every role around impact: <strong>action + skill or tool + business problem + measurable result</strong>.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
+<div style="background: #F6F5F1; border-radius: 12px; padding: 16px 18px; font-size: 15px"><strong>Split internal moves</strong> into separate roles under one company. It shows progression.</div>
+<div style="background: #F6F5F1; border-radius: 12px; padding: 16px 18px; font-size: 15px"><strong>Lead with the strongest result.</strong> LinkedIn shows only the first 2–3 lines.</div>
+<div style="background: #F6F5F1; border-radius: 12px; padding: 16px 18px; font-size: 15px"><strong>Being first counts as impact.</strong> "Launched the platform's first…" needs no number.</div>
+<div style="background: #F6F5F1; border-radius: 12px; padding: 16px 18px; font-size: 15px"><strong>One bullet style throughout.</strong> Broken characters from pasted documents look careless.</div>
+</div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; font-size: 14px"><span style="font-weight: 600">Inputs:</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">Official titles &amp; dates</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">3–5 things you changed per role</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">Proof numbers</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">Firsts &amp; trust signals</span></div>
+<div style="background: #0E1B2C; border-radius: 14px; padding: 24px 26px; display: flex; flex-direction: column; gap: 12px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #7FA2FF">PROMPT</div><pre style="margin: 0; white-space: pre-wrap; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.65; color: #E6EBF5">Rewrite my LinkedIn experience section so it focuses on impact instead of responsibilities.
+For each role, use: action + skills or tools + business problem + measurable result.
+Concise, recruiter-friendly bullets.
+
+Do not invent numbers, achievements or outcomes. When proof is missing, ask me one question before you write that bullet.
+For each role, tell me which achievement should go first and why.
+Flag any number that differs between my LinkedIn and my resume.
+
+Roles and facts: [paste current LinkedIn experience + resume]</pre></div>
+<div style="font-size: 15px; color: #5B6472"><strong style="color: #0E1B2C">Follow-ups:</strong> "Think of what else we can add to [role]" (margin, price competitiveness, events, vendor funding, brands onboarded, in-stock) · "Make it more concise"</div>
+</article>
+
+<!-- STEP 6 -->
+<article id="step6" style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 20px; padding: 36px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; gap: 20px; align-items: baseline; flex-wrap: wrap"><span style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #2F5BEA">STEP 06</span><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">Keyword gap &amp; skills</h3></div>
+<p style="margin: 0; font-size: 17px; max-width: 820px">Pull keywords from real job descriptions rather than guessing them. In our case, "promotions / sale events" appeared in 6 of 6 job descriptions but nowhere on the profile.</p>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; font-size: 14px"><span style="font-weight: 600">Inputs:</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">4–6 live job descriptions</span><span style="background: #F1EFE8; border-radius: 999px; padding: 4px 12px">Current skills &amp; top skills</span></div>
+<div style="background: #0E1B2C; border-radius: 14px; padding: 24px 26px; display: flex; flex-direction: column; gap: 12px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #7FA2FF">PROMPT</div><pre style="margin: 0; white-space: pre-wrap; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.65; color: #E6EBF5">Analyse these target job descriptions [links or text] and extract the most important skills, tools, role titles and industry keywords.
+Compare them with my LinkedIn profile [text] and build a table with:
+- most important keyword (and how many of the JDs mention it)
+- whether it already appears on my profile, and where
+- where it should be added (headline, About, a specific role, skills)
+- proof from my experience
+
+Only suggest a keyword if I have real proof for it. Mark the ones you're unsure about as 'confirm', and ask me about them.</pre></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
+<div style="background: #E8EEFD; border-radius: 12px; padding: 16px 18px; font-size: 15px"><strong>Pin 5 top skills</strong> that match your target role. Ours first read like an account manager's profile.</div>
+<div style="background: #E8EEFD; border-radius: 12px; padding: 16px 18px; font-size: 15px"><strong>Attach each skill</strong> to the roles where you actually used it.</div>
+<div style="background: #E8EEFD; border-radius: 12px; padding: 16px 18px; font-size: 15px"><strong>Get endorsements</strong> on your top 5 from 10–15 former colleagues.</div>
+</div>
+</article>
+
+<!-- STEP 7 -->
+<article id="step7" style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 20px; padding: 36px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; gap: 20px; align-items: baseline; flex-wrap: wrap"><span style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #2F5BEA">STEP 07</span><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">Clean-up</h3></div>
+<p style="margin: 0; font-size: 17px; max-width: 820px">Every section a recruiter scrolls past either adds to your story or works against it.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px">
+<div style="background: #F6F5F1; border-radius: 12px; padding: 16px 18px; font-size: 15px"><strong>Services:</strong> remove side offerings such as coaching or resume reviews.</div>
+<div style="background: #F6F5F1; border-radius: 12px; padding: 16px 18px; font-size: 15px"><strong>Featured:</strong> pin your best posts. Never a resume that shows your phone number.</div>
+<div style="background: #F6F5F1; border-radius: 12px; padding: 16px 18px; font-size: 15px"><strong>College clubs:</strong> move to Education → Activities and societies.</div>
+<div style="background: #F6F5F1; border-radius: 12px; padding: 16px 18px; font-size: 15px"><strong>Volunteering:</strong> its own section, never labelled "Full-time".</div>
+</div>
+<div style="background: #0E1B2C; border-radius: 14px; padding: 24px 26px; display: flex; flex-direction: column; gap: 12px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #7FA2FF">PROMPT</div><pre style="margin: 0; white-space: pre-wrap; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.65; color: #E6EBF5">List everything on my profile that dilutes my positioning as a [target role]. For each item, tell me whether to delete it, move it (and where), or keep it, and why.</pre></div>
+</article>
+
+<!-- STEP 8 -->
+<article id="step8" style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 20px; padding: 36px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; gap: 20px; align-items: baseline; flex-wrap: wrap"><span style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #2F5BEA">STEP 08</span><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">Search visibility</h3></div>
+<p style="margin: 0; font-size: 17px; max-width: 820px">These are the hidden settings and daily habits that decide whether you show up in recruiter searches at all.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<div style="border: 1px solid #E4E1D8; border-radius: 14px; overflow: hidden">
+<div style="padding: 12px 18px; background: #F1EFE8; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase">Settings to fix</div>
+<div style="padding: 12px 18px; border-top: 1px solid #EEEBE3; font-size: 15px"><strong>Open to Work titles:</strong> your 5 target titles only</div>
+<div style="padding: 12px 18px; border-top: 1px solid #EEEBE3; font-size: 15px"><strong>Notice period:</strong> your real one</div>
+<div style="padding: 12px 18px; border-top: 1px solid #EEEBE3; font-size: 15px"><strong>Job alerts:</strong> on, for your target titles</div>
+<div style="padding: 12px 18px; border-top: 1px solid #EEEBE3; font-size: 15px"><strong>Job titles:</strong> official title + domain, e.g. "(Quick Commerce)"</div>
+<div style="padding: 12px 18px; border-top: 1px solid #EEEBE3; font-size: 15px"><strong>Languages:</strong> add the section</div>
+<div style="padding: 12px 18px; border-top: 1px solid #EEEBE3; font-size: 15px"><strong>Notify network:</strong> off before you edit</div>
+</div>
+<div style="border: 1px solid #E4E1D8; border-radius: 14px; overflow: hidden">
+<div style="padding: 12px 18px; background: #E3F4EE; color: #0B5E47; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase">Daily habits · 15 minutes</div>
+<div style="padding: 12px 18px; border-top: 1px solid #EEEBE3; font-size: 15px">Click "I'm interested" on your target companies' pages</div>
+<div style="padding: 12px 18px; border-top: 1px solid #EEEBE3; font-size: 15px">Connect with 20 recruiters a week</div>
+<div style="padding: 12px 18px; border-top: 1px solid #EEEBE3; font-size: 15px">View hiring managers' profiles with your name visible</div>
+<div style="padding: 12px 18px; border-top: 1px solid #EEEBE3; font-size: 15px">Comment on hiring posts within the first hour</div>
+<div style="padding: 12px 18px; border-top: 1px solid #EEEBE3; font-size: 15px">Post weekly with searchable hashtags</div>
+</div>
+</div>
+<div style="background: #0E1B2C; border-radius: 14px; padding: 24px 26px; display: flex; flex-direction: column; gap: 12px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #7FA2FF">PROMPT</div><pre style="margin: 0; white-space: pre-wrap; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.65; color: #E6EBF5">Audit my profile for recruiter search visibility. Here are my Open to Work settings [paste], my analytics [paste] and my target companies [list].
+Tell me which settings to change, which daily habits to start, and what change in search appearances to expect in 2 weeks.</pre></div>
+</article>
+
+<!-- STEP 9 -->
+<article id="step9" style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 20px; padding: 36px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; gap: 20px; align-items: baseline; flex-wrap: wrap"><span style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #2F5BEA">STEP 09</span><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">Consistency check &amp; final review</h3></div>
+<p style="margin: 0; font-size: 17px; max-width: 820px">Recruiters compare your LinkedIn, your resume and what you say in interviews. Any number that differs between them costs you trust fast. Repeat the review after each round of fixes. Ours went from about 5/10 to 9/10 in one session.</p>
+<div style="background: #0E1B2C; border-radius: 14px; padding: 24px 26px; display: flex; flex-direction: column; gap: 12px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #7FA2FF">PROMPT · CONSISTENCY</div><pre style="margin: 0; white-space: pre-wrap; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.65; color: #E6EBF5">Compare my LinkedIn [text] with my resume [attach]. List every title, date and number that doesn't match, and tell me which version is defensible.</pre></div>
+<div style="background: #0E1B2C; border-radius: 14px; padding: 24px 26px; display: flex; flex-direction: column; gap: 12px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #7FA2FF">PROMPT · 30-SECOND RECRUITER REVIEW</div><pre style="margin: 0; white-space: pre-wrap; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.65; color: #E6EBF5">Review my final LinkedIn profile like a busy recruiter with only 30 seconds. Tell me:
+- which role you think I'm suitable for
+- what stands out immediately
+- why my profile looks credible
+- whether you'd contact me for an interview
+Then give me the three most important final improvements. Be honest, specific and critical. Give me a score out of 10.</pre></div>
+</article>
+</section>
+
+<!-- PITFALLS -->
+<section style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #9A4508">Learned the hard way</div>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700; letter-spacing: -0.01em">Pitfalls to avoid</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+<div style="background: #FDF3E7; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 8px"><div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px; color: #7A3606">Inflated numbers</div><div style="font-size: 15px; color: #3D2A1C">A half-year result doubled into an "annual business" doesn't add up when someone checks it. Use what you actually delivered, or label projections correctly.</div></div>
+<div style="background: #FDF3E7; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 8px"><div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px; color: #7A3606">The same number in three versions</div><div style="font-size: 15px; color: #3D2A1C">Fix the source of truth first, then update LinkedIn, the resume and outreach at the same time.</div></div>
+<div style="background: #FDF3E7; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 8px"><div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px; color: #7A3606">Two "Present" roles</div><div style="font-size: 15px; color: #3D2A1C">An old role left open makes it look as if you hold two jobs. Close it.</div></div>
+<div style="background: #FDF3E7; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 8px"><div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px; color: #7A3606">Team size that differs</div><div style="font-size: 15px; color: #3D2A1C">"Led 18" and "hired 21" can both be true. Say which is which.</div></div>
+<div style="background: #FDF3E7; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 8px"><div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px; color: #7A3606">Overclaiming scope</div><div style="font-size: 15px; color: #3D2A1C">"20% of total business" when it was 20% of one category gets caught by anyone in that industry.</div></div>
+<div style="background: #FDF3E7; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 8px"><div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px; color: #7A3606">Your employer finding out</div><div style="font-size: 15px; color: #3D2A1C">Set Open to Work to "Recruiters only", no green banner, "Notify network" off, and skip the share prompts.</div></div>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #E4E1D8; padding-top: 28px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; color: #5B6472; font-size: 14px">
+<span>LinkedIn Optimisation Playbook with Claude</span>
+<span>Run the steps in order · Re-score after each round</span>
+</footer>
+</main>
+</div>
+</body>
+</html>
